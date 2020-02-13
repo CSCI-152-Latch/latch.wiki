@@ -9,3 +9,16 @@ The purpose of LATCH is to create a platform in which people of all STEM careers
 
 ## WireFrame
 WireFram will be linked in the tab pages to the right ->->->
+
+## Features and Functional Requrirments
+### Users create their own Profile
+### Only people who have Accounts may use the site
+### Users create Username and Password *encryted
+### Confirmation Emails
+### Customize Settings per user.
+### Create Posts that can have sub threads
+### Friend Requests
+### Create Request Forms and send to others
+### Create Groups and share together
+### Mobile Support
+### Search for others(still planning how to)

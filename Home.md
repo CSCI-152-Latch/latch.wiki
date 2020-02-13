@@ -8,17 +8,27 @@ LATCH is a social Web platform aimed towards people who are in the pursuit or al
 The purpose of LATCH is to create a platform in which people of all STEM careers can discuss about various topics and to create and seek opportunities for themselves. I want this to be a site where anyone no matter the experience whether they are an expert or a complete noob can log on and join a community that will help them further their goals. 
 
 ## WireFrame
-WireFram will be linked in the tab pages to the right ->->->
+WireFrame will be linked in the tab pages to the right ->->->
 
-## Features and Functional Requrirments
+## Features and Functional Requirements
 ### Users create their own Profile
+We will have database models set for users and users profile being separate because the models will be asking for different information so for the profile model we will having the user fill in information about them.
 ### Only people who have Accounts may use the site
-### Users create Username and Password *encryted
+When users create an account or log into they're account, the site will issue them a token that they will use to navigate the site and you need the token to navigate through and if you do not have the token then the site will direct you to the landing page to sign in or sign up.
+### Users create Username and Password *encrypted
+So for security reasons they password that the user creates must be encrypted encase of security breach of our database. so how we plan on doing this is by using a dependency that nodejs provides called bycryptjs for which we will use in our database for encryption
 ### Confirmation Emails
+As the user signs up for the site they have to insert their email, and once they submit their account information, the site will use an API to send the user a conformation email or more of an email welcoming them to the site.
 ### Customize Settings per user.
+More or less just a dark mode feature that will be implemented through css root data-themes that can be changed on command.
 ### Create Posts that can have sub threads
+So there will be a model in the database about what the post will look like and the user will be able to like or dislike posts and with in the posts create subthreads more of like comments to those posts all comes down to the model and how it is formated.
 ### Friend Requests
+User will be able to send Friend Requests to other users how we plan on doing this is that in the models for users, they will have an array for friends for which other users will put their names in their something like that
 ### Create Request Forms and send to others
 ### Create Groups and share together
+How we plan on implementing this is that users will be able to create groups and have other users join groups, we will have a model set up in the database for groups and that a user can create a group and have other user join said group.
 ### Mobile Support
+What we mean by Mobile Support is that the site will be able to viewed on Mobile Devices such as Phones and or Tablets, How we plan on implementing this is by using Media Queries that will change the style of the layout of the page based on the width size of the current window, not the screen by default.
 ### Search for others(still planning how to)
+How we plan on implementing a search for users function is that we will issue each user an id upon signing up for the site and the user will be able to create a nickname for their account(if name isn't taken) and the user will pop up and the user who is searching will be able to send a request.
